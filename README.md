@@ -55,3 +55,8 @@ As a teacher:
 
 •	I want students to sign in with their name and submit scores so I can track their performance.
 •	I want to export results or view them in a database for evaluation purposes.
+
+AI USAGE:
+
+Helped with project structure and site deployment issues.
+Used for codes related to connecting and implementing the database.
