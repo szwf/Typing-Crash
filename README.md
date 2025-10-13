@@ -2,6 +2,8 @@
 
 Author: Stephen Wang
 
+Web App Link: https://typing-crash.onrender.com/
+
 Class Link: https://johnguerra.co/classes/webDevelopment_online_fall_2025/
 
 Project Description
